@@ -1,0 +1,10 @@
+let studentName;
+let studentId;
+let studentAge;
+let studentEmail;
+let studentPhone;
+let courseName;
+let enrollmentDate;
+let attendancePercentage;
+let registrationStatus;
+let feeBalance;
